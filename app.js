@@ -2,7 +2,7 @@ const log = require("./logger");
 
 function processUserInput(input) {
   try {
-    // Input validation
+    
     if (typeof input !== "string") {
       throw new Error("Input must be a string");
     }
@@ -10,7 +10,6 @@ function processUserInput(input) {
       throw new Error("Input cannot be empty");
     }
 
-    // Business logic (dummy for now)
     log("info", "Input processed successfully", { input });
     return `Processed: ${input}`;
   } catch (err) {
